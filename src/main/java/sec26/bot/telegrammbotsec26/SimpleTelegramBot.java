@@ -1,5 +1,6 @@
 package sec26.bot.telegrammbotsec26;
 
+import jakarta.annotation.PostConstruct;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
@@ -18,6 +19,7 @@ import java.net.URL;
 public class SimpleTelegramBot extends TelegramLongPollingBot {
 
     private static final Logger log = LoggerFactory.getLogger(SimpleTelegramBot.class);
+
     @Value("${telegram.bot.token}")
     private String botToken;
 
